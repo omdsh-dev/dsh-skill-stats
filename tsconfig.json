@@ -1,0 +1,54 @@
+{
+  "compilerOptions": {
+    "strict": true,
+    "noImplicitAny": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "skipLibCheck": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "target": "es2022",
+    "lib": [
+      "es2022",
+      "dom"
+    ],
+    "jsx": "react-jsx",
+    "allowImportingTsExtensions": true,
+    "esModuleInterop": true,
+    "noEmit": true,
+    "baseUrl": ".",
+    "paths": {
+      "cordis": [
+        "../../.dsh/source/current/vendor/cordis"
+      ],
+      "schemastery": [
+        "../../.dsh/source/current/vendor/schemastery"
+      ],
+      "@deepseek-ai/dsh-session": [
+        "../../.dsh/source/current/packages/core/session"
+      ],
+      "@deepseek-ai/dsh-llm": [
+        "../../.dsh/source/current/packages/llm/llm"
+      ],
+      "@deepseek-ai/dsh-home-paths": [
+        "../../.dsh/source/current/packages/util/home-paths"
+      ],
+      "@deepseek-ai/dsh-host-webserver": [
+        "../../.dsh/source/current/packages/host/webserver/lib/types/index.d.ts"
+      ],
+      "@deepseek-ai/dsh-client-ui-conversation/client": [
+        "../../.dsh/source/current/packages/client/ui-conversation/lib/types/client/index.d.ts"
+      ],
+      "@deepseek-ai/dsh-client-runtime/client": [
+        "../../.dsh/source/current/packages/client/runtime/lib/types/client/index.d.ts"
+      ],
+      "@deepseek-ai/dsh-client-ui-settings/client": [
+        "../../.dsh/source/current/packages/client/ui-settings/lib/types/client/index.d.ts"
+      ]
+    }
+  },
+  "include": [
+    "src",
+    "tests"
+  ]
+}

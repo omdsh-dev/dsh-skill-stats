@@ -1,0 +1,13 @@
+{
+  "id": "dsh-skill-stats",
+  "version": "0.1.0",
+  "main": "./lib/index.js",
+  "description": "Skill usage statistics for DSH: counts every skill invocation across sessions (replay of existing logs + live session/event subscription), detects zombie skills, and helps decide which skills to keep.",
+  "engines": {
+    "dsh": ">=0.0.1"
+  },
+  "contributes": {
+    "tools": [],
+    "skills": []
+  }
+}
